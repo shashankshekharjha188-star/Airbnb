@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>Airbnb | Find your place to stay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Airbnb home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.8c-2.1 0-3.8 1.7-5.2 4.5L3.6 22c-1.8 3.7.2 7.2 4.1 7.2 2.6 0 5.2-1.9 8.3-5.5 3.1 3.6 5.7 5.5 8.3 5.5 3.9 0 5.9-3.5 4.1-7.2L21.2 7.3C19.8 4.5 18.1 2.8 16 2.8Zm0 4.1c.7 0 1.6 1.1 2.4 2.7l6.9 14.1c.7 1.4.3 2.1-.9 2.1-1.5 0-3.8-1.9-6.5-5.2l-1.9-2.3-1.9 2.3c-2.7 3.3-5 5.2-6.5 5.2-1.2 0-1.6-.7-.9-2.1l6.9-14.1c.8-1.6 1.7-2.7 2.4-2.7Z"/></svg>
+      <span>airbnb</span>
+    </a>
+    <nav class="top-links" aria-label="Main navigation">
+      <a class="active" href="#">Stays</a><a href="#experiences">Experiences</a><a href="#hosting">Online Experiences</a>
+    </nav>
+    <div class="header-actions">
+      <a class="host-link" href="#hosting">Become a host</a>
+      <button class="icon-button globe" aria-label="Choose language">◎</button>
+      <button class="profile-button" aria-label="Open menu"><span class="menu-lines">☰</span><span class="avatar">●</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-wrap" aria-label="Search stays">
+      <form class="search-bar" id="searchForm">
+        <label class="search-field destination"><span>Where</span><input id="destination" type="text" placeholder="Search destinations" autocomplete="off"></label>
+        <label class="search-field"><span>Check in</span><input id="checkin" type="text" placeholder="Add dates" onfocus="this.type='date'"></label>
+        <label class="search-field"><span>Check out</span><input id="checkout" type="text" placeholder="Add dates" onfocus="this.type='date'"></label>
+        <label class="search-field guests"><span>Who</span><input id="guests" type="text" placeholder="Add guests"></label>
+        <button class="search-submit" type="submit" aria-label="Search"><span>⌕</span></button>
+      </form>
+    </section>
+
+    <section class="category-row" aria-label="Stay categories">
+      <div class="categories" id="categories">
+        <button class="category active" data-category="all"><span>⌂</span><small>All homes</small></button>
+        <button class="category" data-category="beach"><span>♧</span><small>Beachfront</small></button>
+        <button class="category" data-category="cabin"><span>⌁</span><small>Cabins</small></button>
+        <button class="category" data-category="design"><span>◇</span><small>Design</small></button>
+        <button class="category" data-category="pool"><span>▤</span><small>Amazing pools</small></button>
+        <button class="category" data-category="views"><span>♧</span><small>Top views</small></button>
+        <button class="category" data-category="countryside"><span>⌂</span><small Countryside</small></button>
+        <button class="category" data-category="tiny"><span>⌑</span><small>Tiny homes</small></button>
+      </div>
+      <button class="filter-button" id="filterButton"><span>☷</span> Filters</button>
+      <label class="toggle-card"><span>Display total price</span><input type="checkbox" id="priceToggle"><i></i></label>
+    </section>
+
+    <section class="listing-section">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR NEXT GETAWAY</p><h1>Places to stay, <em>made for you.</em></h1></div><p class="results-count" id="resultsCount">Discover 8 unique stays</p></div>
+      <div class="listing-grid" id="listingGrid">
+        <article class="stay-card" data-category="beach pool" data-location="Goa, India" data-price="6840">
+          <div class="photo-wrap"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="Tropical pool beside a modern villa"><button class="heart" aria-label="Save stay">♡</button><span class="guest-fav">Guest favourite</span><div class="photo-dots">● ○ ○ ○ ○</div></div>
+          <div class="stay-info"><div class="stay-title"><strong>Villa by the palms</strong><span>★ 4.96</span></div><p>Candolim, India</p><p>Ocean views · 2 beds</p><p>12–17 Dec</p><div class="price"><b>₹6,840</b> night</div></div>
+        </article>
+        <article class="stay-card" data-category="cabin views" data-location="Manali, India" data-price="5200">
+          <div class="photo-wrap"><img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=900&q=85" alt="Wooden cabin in a forest"><button class="heart" aria-label="Save stay">♡</button><div class="photo-dots">● ○ ○ ○ ○</div></div>
+          <div class="stay-info"><div class="stay-title"><strong>Forest hideaway cabin</strong><span>★ 4.91</span></div><p>Manali, India</p><p>Mountain views · 1 bed</p><p>4–9 Jan</p><div class="price"><b>₹5,200</b> night</div></div>
+        </article>
+        <article class="stay-card" data-category="design pool" data-location="Udaipur, India" data-price="9100">
+          <div class="photo-wrap"><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=85" alt="Contemporary white villa with swimming pool"><button class="heart" aria-label="Save stay">♡</button><span class="guest-fav">Guest favourite</span><div class="photo-dots">● ○ ○ ○ ○</div></div>
+          <div class="stay-info"><div class="stay-title"><strong>Architect's dream villa</strong><span>★ 4.99</span></div><p>Udaipur, India</p><p>Lake views · 3 beds</p><p>18–23 Dec</p><div class="price"><b>₹9,100</b> night</div></div>
+        </article>
+        <article class="stay-card" data-category="beach views" data-location="Varkala, India" data-price="4300">
+          <div class="photo-wrap"><img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=900&q=85" alt="Coastal holiday home surrounded by greenery"><button class="heart" aria-label="Save stay">♡</button><div class="photo-dots">● ○ ○ ○ ○</div></div>
+          <div class="stay-info"><div class="stay-title"><strong>Cliffside coastal retreat</strong><span>★ 4.88</span></div><p>Varkala, India</p><p>Sea views · 2 beds</p><p>7–12 Feb</p><div class="price"><b>₹4,300</b> night</div></div>
+        </article>
+        <article class="stay-card" data-category="countryside design" data-location="Coorg, India" data-price="6100">
+          <div class="photo-wrap"><img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=900&q=85" alt="Peaceful cottage in a green landscape"><button class="heart" aria-label="Save stay">♡</button><div class="photo-dots">● ○ ○ ○ ○</div></div>
+          <div class="stay-info"><div class="stay-title"><strong>Coffee estate cottage</strong><span>★ 4.94</span></div><p>Coorg, India</p><p>Garden views · 2 beds</p><p>3–8 Mar</p><div class="price"><b>₹6,100</b> night</div></div>
+        </article>
+        <article class="stay-card" data-category="tiny cabin" data-location="Rishikesh, India" data-price="3500">
+          <div class="photo-wrap"><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=85" alt="Small wooden cabin in the mountains"><button class="heart" aria-label="Save stay">♡</button><div class="photo-dots">● ○ ○ ○ ○</div></div>
+          <div class="stay-info"><div class="stay-title"><strong>The little mountain house</strong><span>★ 4.90</span></div><p>Rishikesh, India</p><p>River views · 1 bed</p><p>10–15 Jan</p><div class="price"><b>₹3,500</b> night</div></div>
+        </article>
+        <article class="stay-card" data-category="pool design" data-location="Jaipur, India" data-price="7800">
+          <div class="photo-wrap"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Elegant modern home with a courtyard"><button class="heart" aria-label="Save stay">♡</button><span class="guest-fav">Guest favourite</span><div class="photo-dots">● ○ ○ ○ ○</div></div>
+          <div class="stay-info"><div class="stay-title"><strong>Desert modern sanctuary</strong><span>★ 4.97</span></div><p>Jaipur, India</p><p>Courtyard · 2 beds</p><p>21–26 Dec</p><div class="price"><b>₹7,800</b> night</div></div>
+        </article>
+        <article class="stay-card" data-category="beach" data-location="Alibaug, India" data-price="5700">
+          <div class="photo-wrap"><img src="https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?auto=format&fit=crop&w=900&q=85" alt="Beach house with an inviting outdoor space"><button class="heart" aria-label="Save stay">♡</button><div class="photo-dots">● ○ ○ ○ ○</div></div>
+          <div class="stay-info"><div class="stay-title"><strong>Slow days beach house</strong><span>★ 4.89</span></div><p>Alibaug, India</p><p>Beach access · 2 beds</p><p>14–19 Feb</p><div class="price"><b>₹5,700</b> night</div></div>
+        </article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h2>No stays found</h2><p>Try another destination or category.</p><button id="clearSearch">Clear filters</button></div>
+      <div class="inspiration" id="experiences"><div><p class="eyebrow">A LITTLE MORE INSPIRATION</p><h2>Make room for <em>new stories.</em></h2><p>Find a place that makes getting away feel like coming home.</p></div><a href="#listingGrid">Explore stays <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer id="hosting"><div class="footer-brand">airbnb</div><p>© 2026 Airbnb, Inc. · Privacy · Terms · Sitemap</p><p class="demo-note">Frontend concept demo. Bookings and payments are not connected.</p></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
